@@ -1,0 +1,176 @@
+Microsoft Windows [Version 10.0.26300.10253]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Keerthana Tejaswi>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : bbrouter
+   Link-local IPv6 Address . . . . . : fe80::92da:2be6:4b96:2ebd%20
+   IPv4 Address. . . . . . . . . . . : 192.168.1.56
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.1.1
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::49d6:74a1:a34f:8ffa%31
+   IPv4 Address. . . . . . . . . . . : 172.25.128.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+C:\Users\Keerthana Tejaswi>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-7GOR39G
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 28-A0-6B-C7-E5-03
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 2A-A0-6B-C7-E5-02
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : bbrouter
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6E AX211 160MHz
+   Physical Address. . . . . . . . . : 28-A0-6B-C7-E5-02
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::92da:2be6:4b96:2ebd%20(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.1.56(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 20 December 2026 11:24:39
+   Lease Expires . . . . . . . . . . : 20 December 2026 23:24:39
+   Default Gateway . . . . . . . . . : 192.168.1.1
+   DHCP Server . . . . . . . . . . . : 192.168.1.1
+   DHCPv6 IAID . . . . . . . . . . . : 304652395
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-75-B1-43-00-E0-4C-68-16-9A
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+                                       8.8.4.4
+                                       fe80::1%20
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-ED-B7-96
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::49d6:74a1:a34f:8ffa%31(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.25.128.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 520099165
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-75-B1-43-00-E0-4C-68-16-9A
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\Keerthana Tejaswi>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Keerthana Tejaswi>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=4ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=11ms TTL=64
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 11ms, Average = 5ms
+
+C:\Users\Keerthana Tejaswi>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=22ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=76ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=21ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 17ms, Maximum = 76ms, Average = 34ms
+
+C:\Users\Keerthana Tejaswi>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1025::8b
+          2404:6800:4000:1025::66
+          2404:6800:4000:1025::64
+          2404:6800:4000:1025::8a
+          192.178.211.100
+          192.178.211.102
+          192.178.211.113
+          192.178.211.139
+          192.178.211.138
+          192.178.211.101
+
+
+C:\Users\Keerthana Tejaswi>tracert google.com
+
+Tracing route to google.com [192.178.211.102]
+over a maximum of 30 hops:
+
+  1     2 ms   205 ms     2 ms  192.168.1.1
+  2    28 ms   134 ms    46 ms  10.99.99.1
+  3    39 ms    28 ms    15 ms  110.235.231.75
+  4     9 ms     4 ms     8 ms  110.235.231.1
+  5     5 ms     4 ms     8 ms  144.48.72.160
+  6    21 ms    26 ms     *     110.235.231.210
+  7    22 ms    17 ms    15 ms  142.250.166.160
+  8    28 ms    22 ms    22 ms  lcbomp-in-f102.1e100.net [192.178.211.102]
+
+Trace complete.
+
+C:\Users\Keerthana Tejaswi>getmac
+
+Physical Address    Transport Name                             
+=================== ==========================================================
+28-A0-6B-C7-E5-02   \Device\Tcpip_{F953D845-3BEA-49E7-BEE5-8DE93F363481}
